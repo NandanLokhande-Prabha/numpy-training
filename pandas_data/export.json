@@ -1,0 +1,37 @@
+[
+    {
+        "Name":"Amit",
+        "Age":21,
+        "Marks":80,
+        "City":"Pune",
+        "Date":"2026-01-10"
+    },
+    {
+        "Name":"Rahul",
+        "Age":22,
+        "Marks":85,
+        "City":"Mumbai",
+        "Date":"2026-01-11"
+    },
+    {
+        "Name":"Sneha",
+        "Age":20,
+        "Marks":90,
+        "City":"Nashik",
+        "Date":"2026-01-12"
+    },
+    {
+        "Name":"Priya",
+        "Age":23,
+        "Marks":75,
+        "City":"Pune",
+        "Date":"2026-01-13"
+    },
+    {
+        "Name":"Raj",
+        "Age":21,
+        "Marks":88,
+        "City":"Nagpur",
+        "Date":"2026-01-14"
+    }
+]

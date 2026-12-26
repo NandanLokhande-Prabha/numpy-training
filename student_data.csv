@@ -1,0 +1,11 @@
+Name,Department,Age,Marks,Price,Quantity,Total,Bonus,Result
+Amit,IT,21,85,100,2,200,20.0,Pass
+Sneha,HR,22,78,200,3,600,60.0,Pass
+Rahul,IT,23,65,150,1,150,15.0,Pass
+Priya,Finance,21,92,300,4,1200,120.0,Pass
+Rohit,HR,22,45,250,2,500,50.0,Pass
+Neha,Finance,24,88,180,5,900,90.0,Pass
+Karan,IT,23,35,120,3,360,36.0,Needs Improvement
+Pooja,HR,21,72,220,2,440,44.0,Pass
+Vikas,Finance,22,95,350,1,350,35.0,Pass
+Anjali,IT,23,80,400,4,1600,160.0,Pass

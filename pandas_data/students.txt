@@ -1,0 +1,6 @@
+Name	Age	Marks	City	Date
+Amit	21	80	Pune	2026-01-10
+Rahul	22	85	Mumbai	2026-01-11
+Sneha	20	90	Nashik	2026-01-12
+Priya	23	75	Pune	2026-01-13
+Raj	21	88	Nagpur	2026-01-14
